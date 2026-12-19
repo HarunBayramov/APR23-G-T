@@ -1,0 +1,55 @@
+.projects-grid {
+    display: flex;
+    gap: 24px;
+}
+
+.project-card {
+    flex: 1;
+    background-color: #16253d;
+    border-top: 3px solid #38bdf8;
+    border-radius: 8px;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-number {
+    font-size: 28px;
+    font-weight: bold;
+    color: #334155;
+    margin-bottom: 18px;
+}
+
+.project-title {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.project-desc {
+    color: #94a3b8;
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.tags {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.tag {
+    border: 1px solid #38bdf8;
+    color: #38bdf8;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.view-link {
+    color: #38bdf8;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: auto;
+}
